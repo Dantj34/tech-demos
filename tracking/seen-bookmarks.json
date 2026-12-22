@@ -11,12 +11,6 @@
       "title": "teardown (Claude skill: picture to 3D animation)",
       "url": "https://x.com/i/status/2117320669838880781",
       "date": "2026-11-04"
-    },
-    {
-      "id": "2133206065529475115",
-      "title": "Proxima-1 (SpAItial simulation world model)",
-      "url": "https://x.com/risingodegua/status/2133206065529475115",
-      "date": "2026-12-16"
     }
   ],
   "built": [
@@ -54,6 +48,12 @@
       "title": "AgentCraft (multi-agent Claude harness in Minecraft)",
       "url": "https://x.com/BlendiByl/status/2106226258984264042",
       "date": "2026-10-05"
+    },
+    {
+      "id": "2133206065529475115",
+      "title": "Proxima-1 (SpAItial simulation world model)",
+      "url": "https://x.com/risingodegua/status/2133206065529475115",
+      "date": "2026-12-16"
     }
   ]
 }
